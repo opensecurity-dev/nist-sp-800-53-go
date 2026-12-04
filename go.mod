@@ -3,7 +3,7 @@ module github.com/opensecurity-dev/nist-sp-800-53-go
 go 1.26.0
 
 require (
-	github.com/defenseunicorns/go-oscal v0.7.2
+	github.com/defenseunicorns/go-oscal v0.7.3
 	github.com/grokify/go-mkdocs v0.3.1
 	github.com/spf13/cobra v1.10.2
 )
